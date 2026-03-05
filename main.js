@@ -1,9 +1,9 @@
 import './src/style.css';
 
 const tasks = [
-    { id: 1, text: 'Быть мамой', completed: false },
-    { id: 2, text: 'Дать списать', completed: true },
-    { id: 3, text: 'Убрать туалет', completed: false }
+    { id: 1, text: 'Стать жёсткой вумен', completed: false },
+    { id: 2, text: 'Дать сдачи', completed: true },
+    { id: 3, text: 'Молиться в четверг', completed: false }
 ];
 
 let nextId = 4;
